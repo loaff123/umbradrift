@@ -1,0 +1,1380 @@
+{
+  "summary": {
+    "adaptive": {
+      "mae_s": 0.00019153729624425372,
+      "max_s": 0.0014510276960209012,
+      "missed": 0
+    },
+    "uniform": {
+      "mae_s": 4.632230165167165,
+      "max_s": 20.173660831166096,
+      "missed": 0
+    },
+    "minute": {
+      "mae_s": 16.73757413770305,
+      "max_s": 105.77957535092719,
+      "missed": 0
+    }
+  },
+  "graze": {
+    "roots": [
+      14631.750727842082,
+      14631.889925569212
+    ],
+    "seconds": 0.13919772713052225,
+    "minute": 0,
+    "integer_second": 0
+  },
+  "rows": [
+    {
+      "i": 0,
+      "truth": 201.93488842842635,
+      "adaptive": 201.9345474243164,
+      "uniform": 207.6923076923077,
+      "minute": 180.0,
+      "count": 26,
+      "minute_count": 9
+    },
+    {
+      "i": 1,
+      "truth": 195.29526058759075,
+      "adaptive": 195.2955780029297,
+      "uniform": 200.0,
+      "minute": 180.0,
+      "count": 27,
+      "minute_count": 9
+    },
+    {
+      "i": 2,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 3,
+      "truth": 323.70462095877156,
+      "adaptive": 323.704833984375,
+      "uniform": 320.0,
+      "minute": 360.0,
+      "count": 87,
+      "minute_count": 16
+    },
+    {
+      "i": 4,
+      "truth": 809.6513716389891,
+      "adaptive": 809.6511840820312,
+      "uniform": 822.8571428571429,
+      "minute": 840.0,
+      "count": 49,
+      "minute_count": 16
+    },
+    {
+      "i": 5,
+      "truth": 137.97886034380645,
+      "adaptive": 137.9791259765625,
+      "uniform": 133.95348837209303,
+      "minute": 180.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 6,
+      "truth": 428.79489880101755,
+      "adaptive": 428.79547119140625,
+      "uniform": 426.66666666666663,
+      "minute": 420.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 7,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 12,
+      "minute_count": 16
+    },
+    {
+      "i": 8,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 9,
+      "truth": 183.86062626959756,
+      "adaptive": 183.86077880859375,
+      "uniform": 192.0,
+      "minute": 180.0,
+      "count": 50,
+      "minute_count": 16
+    },
+    {
+      "i": 10,
+      "truth": 203.56305966957007,
+      "adaptive": 203.56318473815918,
+      "uniform": 202.5,
+      "minute": 180.0,
+      "count": 24,
+      "minute_count": 9
+    },
+    {
+      "i": 11,
+      "truth": 232.8347199690761,
+      "adaptive": 232.83496856689453,
+      "uniform": 225.0,
+      "minute": 240.0,
+      "count": 24,
+      "minute_count": 9
+    },
+    {
+      "i": 12,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 13,
+      "truth": 148.12569365045056,
+      "adaptive": 148.126220703125,
+      "uniform": 141.4736842105263,
+      "minute": 180.0,
+      "count": 95,
+      "minute_count": 16
+    },
+    {
+      "i": 14,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 15,
+      "truth": 373.26695899805054,
+      "adaptive": 373.26690673828125,
+      "uniform": 392.7272727272727,
+      "minute": 360.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 16,
+      "truth": 305.3754324687179,
+      "adaptive": 305.3759765625,
+      "uniform": 320.0,
+      "minute": 300.0,
+      "count": 51,
+      "minute_count": 16
+    },
+    {
+      "i": 17,
+      "truth": 353.42555641871877,
+      "adaptive": 353.42559814453125,
+      "uniform": 354.7826086956522,
+      "minute": 360.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 18,
+      "truth": 287.78782679792494,
+      "adaptive": 287.78759765625,
+      "uniform": 288.0,
+      "minute": 300.0,
+      "count": 50,
+      "minute_count": 16
+    },
+    {
+      "i": 19,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 5,
+      "minute_count": 16
+    },
+    {
+      "i": 20,
+      "truth": 191.21246320114005,
+      "adaptive": 191.21257781982422,
+      "uniform": 200.0,
+      "minute": 180.0,
+      "count": 27,
+      "minute_count": 9
+    },
+    {
+      "i": 21,
+      "truth": 214.53444434015546,
+      "adaptive": 214.5344066619873,
+      "uniform": 207.6923076923077,
+      "minute": 240.0,
+      "count": 26,
+      "minute_count": 9
+    },
+    {
+      "i": 22,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 23,
+      "truth": 936.9739254291635,
+      "adaptive": 936.9735717773438,
+      "uniform": 940.0,
+      "minute": 960.0,
+      "count": 48,
+      "minute_count": 16
+    },
+    {
+      "i": 24,
+      "truth": 239.70402518473566,
+      "adaptive": 239.70428466796875,
+      "uniform": 239.99999999999997,
+      "minute": 240.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 25,
+      "truth": 391.3760149287991,
+      "adaptive": 391.375732421875,
+      "uniform": 396.5217391304348,
+      "minute": 420.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 26,
+      "truth": 233.49670137045905,
+      "adaptive": 233.4967041015625,
+      "uniform": 240.0,
+      "minute": 240.0,
+      "count": 48,
+      "minute_count": 16
+    },
+    {
+      "i": 27,
+      "truth": 404.00794534548186,
+      "adaptive": 404.007568359375,
+      "uniform": 400.0,
+      "minute": 420.0,
+      "count": 48,
+      "minute_count": 16
+    },
+    {
+      "i": 28,
+      "truth": 311.37177830492146,
+      "adaptive": 311.37176513671875,
+      "uniform": 298.66666666666663,
+      "minute": 300.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 29,
+      "truth": 291.48645379114896,
+      "adaptive": 291.48651123046875,
+      "uniform": 290.2325581395349,
+      "minute": 300.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 30,
+      "truth": 178.92349316866603,
+      "adaptive": 178.92325401306152,
+      "uniform": 187.82608695652175,
+      "minute": 180.0,
+      "count": 23,
+      "minute_count": 9
+    },
+    {
+      "i": 31,
+      "truth": 246.62659625837114,
+      "adaptive": 246.62672424316406,
+      "uniform": 240.0,
+      "minute": 240.0,
+      "count": 27,
+      "minute_count": 9
+    },
+    {
+      "i": 32,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 33,
+      "truth": 139.8519518612884,
+      "adaptive": 139.8529052734375,
+      "uniform": 133.06930693069307,
+      "minute": 180.0,
+      "count": 101,
+      "minute_count": 16
+    },
+    {
+      "i": 34,
+      "truth": 294.33005923673045,
+      "adaptive": 294.3296813964844,
+      "uniform": 307.2,
+      "minute": 300.0,
+      "count": 25,
+      "minute_count": 16
+    },
+    {
+      "i": 35,
+      "truth": 276.1475588816684,
+      "adaptive": 276.1468505859375,
+      "uniform": 265.53191489361706,
+      "minute": 300.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 36,
+      "truth": 515.9722073143348,
+      "adaptive": 515.97216796875,
+      "uniform": 528.9795918367347,
+      "minute": 540.0,
+      "count": 49,
+      "minute_count": 16
+    },
+    {
+      "i": 37,
+      "truth": 246.94000950665213,
+      "adaptive": 246.939697265625,
+      "uniform": 239.99999999999997,
+      "minute": 240.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 38,
+      "truth": 212.87276781606488,
+      "adaptive": 212.8729248046875,
+      "uniform": 218.18181818181816,
+      "minute": 240.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 39,
+      "truth": 221.70381735125557,
+      "adaptive": 221.7041015625,
+      "uniform": 224.6808510638298,
+      "minute": 180.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 40,
+      "truth": 232.28561803500634,
+      "adaptive": 232.2854461669922,
+      "uniform": 240.0,
+      "minute": 240.0,
+      "count": 27,
+      "minute_count": 9
+    },
+    {
+      "i": 41,
+      "truth": 205.10266857908573,
+      "adaptive": 205.10247230529785,
+      "uniform": 211.30434782608697,
+      "minute": 180.0,
+      "count": 23,
+      "minute_count": 9
+    },
+    {
+      "i": 42,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 43,
+      "truth": 314.1082405685447,
+      "adaptive": 314.1082763671875,
+      "uniform": 308.9655172413793,
+      "minute": 360.0,
+      "count": 87,
+      "minute_count": 16
+    },
+    {
+      "i": 44,
+      "truth": 227.34894233266823,
+      "adaptive": 227.348876953125,
+      "uniform": 224.6808510638298,
+      "minute": 240.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 45,
+      "truth": 274.8750368687324,
+      "adaptive": 274.87518310546875,
+      "uniform": 265.53191489361706,
+      "minute": 300.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 46,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 47,
+      "truth": 363.03946341131814,
+      "adaptive": 363.03955078125,
+      "uniform": 367.6595744680851,
+      "minute": 360.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 48,
+      "truth": 63.47380853747018,
+      "adaptive": 63.4735107421875,
+      "uniform": 64.0,
+      "minute": 60.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 49,
+      "truth": 239.56549508450553,
+      "adaptive": 239.5654296875,
+      "uniform": 245.10638297872342,
+      "minute": 240.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 50,
+      "truth": 213.2579098037677,
+      "adaptive": 213.2577610015869,
+      "uniform": 202.5,
+      "minute": 240.0,
+      "count": 24,
+      "minute_count": 9
+    },
+    {
+      "i": 51,
+      "truth": 206.15620580140967,
+      "adaptive": 206.15612983703613,
+      "uniform": 211.30434782608697,
+      "minute": 180.0,
+      "count": 23,
+      "minute_count": 9
+    },
+    {
+      "i": 52,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 53,
+      "truth": 207.59340920322575,
+      "adaptive": 207.59307861328125,
+      "uniform": 213.33333333333331,
+      "minute": 240.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 54,
+      "truth": 279.83372173598036,
+      "adaptive": 279.83367919921875,
+      "uniform": 283.6363636363636,
+      "minute": 240.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 55,
+      "truth": 88.648834311869,
+      "adaptive": 88.648681640625,
+      "uniform": 91.42857142857143,
+      "minute": 120.0,
+      "count": 42,
+      "minute_count": 16
+    },
+    {
+      "i": 56,
+      "truth": 206.631241557654,
+      "adaptive": 206.630859375,
+      "uniform": 208.69565217391306,
+      "minute": 180.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 57,
+      "truth": 324.90929890586995,
+      "adaptive": 324.90875244140625,
+      "uniform": 320.0,
+      "minute": 300.0,
+      "count": 48,
+      "minute_count": 16
+    },
+    {
+      "i": 58,
+      "truth": 248.84246941376477,
+      "adaptive": 248.8421630859375,
+      "uniform": 251.42857142857144,
+      "minute": 300.0,
+      "count": 42,
+      "minute_count": 16
+    },
+    {
+      "i": 59,
+      "truth": 204.60522334021516,
+      "adaptive": 204.60479736328125,
+      "uniform": 208.69565217391306,
+      "minute": 240.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 60,
+      "truth": 183.53474512894172,
+      "adaptive": 183.53493690490723,
+      "uniform": 187.82608695652175,
+      "minute": 180.0,
+      "count": 23,
+      "minute_count": 9
+    },
+    {
+      "i": 61,
+      "truth": 186.216786868521,
+      "adaptive": 186.21697425842285,
+      "uniform": 187.82608695652175,
+      "minute": 180.0,
+      "count": 23,
+      "minute_count": 9
+    },
+    {
+      "i": 62,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 63,
+      "truth": 207.48821871122345,
+      "adaptive": 207.48870849609375,
+      "uniform": 208.69565217391306,
+      "minute": 240.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 64,
+      "truth": 63.81002446752973,
+      "adaptive": 63.809814453125,
+      "uniform": 43.63636363636363,
+      "minute": 60.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 65,
+      "truth": 154.5912004651036,
+      "adaptive": 154.5908203125,
+      "uniform": 163.40425531914894,
+      "minute": 120.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 66,
+      "truth": 188.26330742845312,
+      "adaptive": 188.2635498046875,
+      "uniform": 196.36363636363635,
+      "minute": 180.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 67,
+      "truth": 187.0505664194934,
+      "adaptive": 187.05047607421875,
+      "uniform": 178.6046511627907,
+      "minute": 180.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 68,
+      "truth": 196.79384314757772,
+      "adaptive": 196.79351806640625,
+      "uniform": 200.93023255813955,
+      "minute": 180.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 69,
+      "truth": 222.68674937286414,
+      "adaptive": 222.6873779296875,
+      "uniform": 228.57142857142858,
+      "minute": 240.0,
+      "count": 42,
+      "minute_count": 16
+    },
+    {
+      "i": 70,
+      "truth": 158.03185983246658,
+      "adaptive": 158.03189277648926,
+      "uniform": 160.0,
+      "minute": 180.0,
+      "count": 27,
+      "minute_count": 9
+    },
+    {
+      "i": 71,
+      "truth": 225.8502307344461,
+      "adaptive": 225.85015296936035,
+      "uniform": 225.0,
+      "minute": 240.0,
+      "count": 24,
+      "minute_count": 9
+    },
+    {
+      "i": 72,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 5,
+      "minute_count": 16
+    },
+    {
+      "i": 73,
+      "truth": 374.2204246490728,
+      "adaptive": 374.220703125,
+      "uniform": 376.88888888888886,
+      "minute": 480.0,
+      "count": 135,
+      "minute_count": 16
+    },
+    {
+      "i": 74,
+      "truth": 208.817846032558,
+      "adaptive": 208.8177490234375,
+      "uniform": 213.33333333333331,
+      "minute": 180.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 75,
+      "truth": 298.27443130896427,
+      "adaptive": 298.27423095703125,
+      "uniform": 290.2325581395349,
+      "minute": 300.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 76,
+      "truth": 209.3111401416827,
+      "adaptive": 209.31060791015625,
+      "uniform": 208.69565217391306,
+      "minute": 180.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 77,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 78,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 11,
+      "minute_count": 16
+    },
+    {
+      "i": 79,
+      "truth": 271.7352909250185,
+      "adaptive": 271.7352294921875,
+      "uniform": 277.3333333333333,
+      "minute": 300.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 80,
+      "truth": 305.0249252602225,
+      "adaptive": 305.0248432159424,
+      "uniform": 308.57142857142856,
+      "minute": 300.0,
+      "count": 28,
+      "minute_count": 9
+    },
+    {
+      "i": 81,
+      "truth": 188.20427440677304,
+      "adaptive": 188.20429801940918,
+      "uniform": 196.36363636363637,
+      "minute": 180.0,
+      "count": 22,
+      "minute_count": 9
+    },
+    {
+      "i": 82,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 83,
+      "truth": 294.4011726862518,
+      "adaptive": 294.4010925292969,
+      "uniform": 292.17391304347825,
+      "minute": 360.0,
+      "count": 69,
+      "minute_count": 16
+    },
+    {
+      "i": 84,
+      "truth": 143.15916798985563,
+      "adaptive": 143.1591796875,
+      "uniform": 142.97872340425533,
+      "minute": 120.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 85,
+      "truth": 242.26707062637433,
+      "adaptive": 242.266845703125,
+      "uniform": 251.42857142857144,
+      "minute": 240.0,
+      "count": 42,
+      "minute_count": 16
+    },
+    {
+      "i": 86,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 15,
+      "minute_count": 16
+    },
+    {
+      "i": 87,
+      "truth": 209.08731085830368,
+      "adaptive": 209.08721923828125,
+      "uniform": 200.93023255813955,
+      "minute": 180.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 88,
+      "truth": 170.7635861155577,
+      "adaptive": 170.76324462890625,
+      "uniform": 178.6046511627907,
+      "minute": 180.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 89,
+      "truth": 258.9851022041403,
+      "adaptive": 258.98529052734375,
+      "uniform": 261.8181818181818,
+      "minute": 240.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 90,
+      "truth": 246.81101691012736,
+      "adaptive": 246.81103706359863,
+      "uniform": 240.0,
+      "minute": 240.0,
+      "count": 27,
+      "minute_count": 9
+    },
+    {
+      "i": 91,
+      "truth": 198.23182933486532,
+      "adaptive": 198.2321548461914,
+      "uniform": 194.4,
+      "minute": 180.0,
+      "count": 25,
+      "minute_count": 9
+    },
+    {
+      "i": 92,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 93,
+      "truth": 356.09058696136344,
+      "adaptive": 356.0911560058594,
+      "uniform": 362.2641509433962,
+      "minute": 300.0,
+      "count": 106,
+      "minute_count": 16
+    },
+    {
+      "i": 94,
+      "truth": 193.44826512387954,
+      "adaptive": 193.447998046875,
+      "uniform": 187.82608695652175,
+      "minute": 180.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 95,
+      "truth": 161.36968114739284,
+      "adaptive": 161.36993408203125,
+      "uniform": 156.27906976744185,
+      "minute": 120.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 96,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 7,
+      "minute_count": 16
+    },
+    {
+      "i": 97,
+      "truth": 152.73384260502644,
+      "adaptive": 152.7337646484375,
+      "uniform": 166.95652173913044,
+      "minute": 180.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 98,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 11,
+      "minute_count": 16
+    },
+    {
+      "i": 99,
+      "truth": 224.79555641417392,
+      "adaptive": 224.79583740234375,
+      "uniform": 234.14634146341461,
+      "minute": 240.0,
+      "count": 41,
+      "minute_count": 16
+    },
+    {
+      "i": 100,
+      "truth": 190.5321389491437,
+      "adaptive": 190.53202629089355,
+      "uniform": 196.36363636363637,
+      "minute": 180.0,
+      "count": 22,
+      "minute_count": 9
+    },
+    {
+      "i": 101,
+      "truth": 186.22567671781871,
+      "adaptive": 186.22547149658203,
+      "uniform": 194.4,
+      "minute": 180.0,
+      "count": 25,
+      "minute_count": 9
+    },
+    {
+      "i": 102,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 4,
+      "minute_count": 16
+    },
+    {
+      "i": 103,
+      "truth": 508.0320360378828,
+      "adaptive": 508.0323486328125,
+      "uniform": 520.4819277108434,
+      "minute": 600.0,
+      "count": 166,
+      "minute_count": 16
+    },
+    {
+      "i": 104,
+      "truth": 284.41445583407767,
+      "adaptive": 284.41497802734375,
+      "uniform": 292.17391304347825,
+      "minute": 240.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 105,
+      "truth": 169.02284133806825,
+      "adaptive": 169.0224609375,
+      "uniform": 183.82978723404256,
+      "minute": 120.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 106,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 107,
+      "truth": 138.74066219013184,
+      "adaptive": 138.7408447265625,
+      "uniform": 156.27906976744185,
+      "minute": 120.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 108,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 11,
+      "minute_count": 16
+    },
+    {
+      "i": 109,
+      "truth": 331.6260252725333,
+      "adaptive": 331.6259765625,
+      "uniform": 333.9130434782609,
+      "minute": 300.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 110,
+      "truth": 223.902278920752,
+      "adaptive": 223.90239715576172,
+      "uniform": 216.0,
+      "minute": 240.0,
+      "count": 25,
+      "minute_count": 9
+    },
+    {
+      "i": 111,
+      "truth": 188.8680058812024,
+      "adaptive": 188.8677520751953,
+      "uniform": 186.20689655172413,
+      "minute": 180.0,
+      "count": 29,
+      "minute_count": 9
+    },
+    {
+      "i": 112,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 3,
+      "minute_count": 16
+    },
+    {
+      "i": 113,
+      "truth": 526.7633834007429,
+      "adaptive": 526.7619323730469,
+      "uniform": 527.3239436619718,
+      "minute": 540.0,
+      "count": 142,
+      "minute_count": 16
+    },
+    {
+      "i": 114,
+      "truth": 245.38989336113445,
+      "adaptive": 245.38970947265625,
+      "uniform": 229.56521739130434,
+      "minute": 240.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 115,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 13,
+      "minute_count": 16
+    },
+    {
+      "i": 116,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 7,
+      "minute_count": 16
+    },
+    {
+      "i": 117,
+      "truth": 253.92934251669794,
+      "adaptive": 253.9288330078125,
+      "uniform": 251.42857142857144,
+      "minute": 240.0,
+      "count": 42,
+      "minute_count": 16
+    },
+    {
+      "i": 118,
+      "truth": 210.08121945615858,
+      "adaptive": 210.081298828125,
+      "uniform": 204.25531914893617,
+      "minute": 240.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 119,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 9,
+      "minute_count": 16
+    },
+    {
+      "i": 120,
+      "truth": 183.86182324553374,
+      "adaptive": 183.86195182800293,
+      "uniform": 187.82608695652175,
+      "minute": 180.0,
+      "count": 23,
+      "minute_count": 9
+    },
+    {
+      "i": 121,
+      "truth": 227.966305151931,
+      "adaptive": 227.96622276306152,
+      "uniform": 225.0,
+      "minute": 240.0,
+      "count": 24,
+      "minute_count": 9
+    },
+    {
+      "i": 122,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 4,
+      "minute_count": 16
+    },
+    {
+      "i": 123,
+      "truth": 960,
+      "adaptive": 960.0,
+      "uniform": 960.0,
+      "minute": 960.0,
+      "count": 9,
+      "minute_count": 16
+    },
+    {
+      "i": 124,
+      "truth": 354.59903473453596,
+      "adaptive": 354.59930419921875,
+      "uniform": 349.09090909090907,
+      "minute": 360.0,
+      "count": 44,
+      "minute_count": 16
+    },
+    {
+      "i": 125,
+      "truth": 218.83249413524754,
+      "adaptive": 218.83209228515625,
+      "uniform": 223.25581395348837,
+      "minute": 240.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 126,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 6,
+      "minute_count": 16
+    },
+    {
+      "i": 127,
+      "truth": 216.5317643044982,
+      "adaptive": 216.53228759765625,
+      "uniform": 208.69565217391306,
+      "minute": 240.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 128,
+      "truth": 315.11671351245604,
+      "adaptive": 315.11627197265625,
+      "uniform": 313.04347826086956,
+      "minute": 300.0,
+      "count": 46,
+      "minute_count": 16
+    },
+    {
+      "i": 129,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    },
+    {
+      "i": 130,
+      "truth": 186.3053491654573,
+      "adaptive": 186.30555152893066,
+      "uniform": 186.92307692307693,
+      "minute": 180.0,
+      "count": 26,
+      "minute_count": 9
+    },
+    {
+      "i": 131,
+      "truth": 311.5019542336231,
+      "adaptive": 311.5023651123047,
+      "uniform": 306.0,
+      "minute": 300.0,
+      "count": 30,
+      "minute_count": 9
+    },
+    {
+      "i": 132,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 133,
+      "truth": 508.15951892454177,
+      "adaptive": 508.16015625,
+      "uniform": 497.34939759036143,
+      "minute": 600.0,
+      "count": 166,
+      "minute_count": 16
+    },
+    {
+      "i": 134,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 8,
+      "minute_count": 16
+    },
+    {
+      "i": 135,
+      "truth": 320.47153296810575,
+      "adaptive": 320.47210693359375,
+      "uniform": 333.0612244897959,
+      "minute": 300.0,
+      "count": 49,
+      "minute_count": 16
+    },
+    {
+      "i": 136,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 12,
+      "minute_count": 16
+    },
+    {
+      "i": 137,
+      "truth": 248.8569208192639,
+      "adaptive": 248.8568115234375,
+      "uniform": 240.0,
+      "minute": 240.0,
+      "count": 48,
+      "minute_count": 16
+    },
+    {
+      "i": 138,
+      "truth": 169.5007878318429,
+      "adaptive": 169.500732421875,
+      "uniform": 163.40425531914894,
+      "minute": 180.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 139,
+      "truth": 103.8332875056658,
+      "adaptive": 103.8330078125,
+      "uniform": 106.66666666666666,
+      "minute": 60.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 140,
+      "truth": 193.71799011703115,
+      "adaptive": 193.71814727783203,
+      "uniform": 194.4,
+      "minute": 180.0,
+      "count": 25,
+      "minute_count": 9
+    },
+    {
+      "i": 141,
+      "truth": 297.41711670940276,
+      "adaptive": 297.41698265075684,
+      "uniform": 290.7692307692308,
+      "minute": 300.0,
+      "count": 26,
+      "minute_count": 9
+    },
+    {
+      "i": 142,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 3,
+      "minute_count": 16
+    },
+    {
+      "i": 143,
+      "truth": 501.1047117622802,
+      "adaptive": 501.1051940917969,
+      "uniform": 494.11764705882354,
+      "minute": 540.0,
+      "count": 68,
+      "minute_count": 16
+    },
+    {
+      "i": 144,
+      "truth": 281.3240068659652,
+      "adaptive": 281.32415771484375,
+      "uniform": 277.3333333333333,
+      "minute": 240.0,
+      "count": 45,
+      "minute_count": 16
+    },
+    {
+      "i": 145,
+      "truth": 320.5911986522842,
+      "adaptive": 320.59112548828125,
+      "uniform": 320.0,
+      "minute": 300.0,
+      "count": 42,
+      "minute_count": 16
+    },
+    {
+      "i": 146,
+      "truth": 267.9773238252383,
+      "adaptive": 267.97760009765625,
+      "uniform": 267.90697674418607,
+      "minute": 240.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 147,
+      "truth": 406.3359218989499,
+      "adaptive": 406.3359375,
+      "uniform": 408.51063829787233,
+      "minute": 360.0,
+      "count": 47,
+      "minute_count": 16
+    },
+    {
+      "i": 148,
+      "truth": 140.02155862143263,
+      "adaptive": 140.02166748046875,
+      "uniform": 156.27906976744185,
+      "minute": 120.0,
+      "count": 43,
+      "minute_count": 16
+    },
+    {
+      "i": 149,
+      "truth": 0,
+      "adaptive": 0.0,
+      "uniform": 0.0,
+      "minute": 0.0,
+      "count": 10,
+      "minute_count": 16
+    }
+  ]
+}
