@@ -48,6 +48,10 @@ try{
   let scans=0,replays=0
   async function audit(){
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+    assert(await page.evaluate(()=>[...document.querySelectorAll(".head span")].every((el,i)=>{
+      const a=el.getBoundingClientRect(),b=document.querySelector(".waypoint").children[i].getBoundingClientRect()
+      return Math.abs(a.left-b.left)<1
+    })))
     const violations=await page.evaluate(async()=>(await axe.run()).violations.map(v=>[v.id,v.impact,v.nodes.map(n=>n.target)]))
     assert.deepEqual(violations,[])
     scans++
