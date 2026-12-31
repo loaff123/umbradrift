@@ -1,5 +1,7 @@
 # UmbraDrift
 
+[Open UmbraDrift · 在线体验](https://loaff123.github.io/umbradrift/)
+
 In a simulated pass near Sydney on 22 July 2028, the moving observer spends about 274 seconds in totality. Staying at the first waypoint at the same height gives about 230 seconds. Edit the timing and see how that difference changes.
 
 **Educational geometry only. Never use these results for eye safety, navigation or flight planning.** Numerical resolution says nothing about the precision of an actual eclipse forecast.
