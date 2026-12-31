@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UmbraDrift · Eclipse tracks</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='17' fill='%23ffb151'/%3E%3Ccircle cx='15' cy='16' r='14' fill='%23081827'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="17" fill="#ffc477"/><circle cx="17" cy="18" r="15" fill="#0c1928"/><path d="M3 35 39 7" stroke="#a4f7ee" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="29" r="4" fill="#a4f7ee"/></svg>UmbraDrift</div>
+<div class="actions"><button id="method" data-cn="原理">Method</button><button id="lang" lang="zh-CN">简中</button>
+<label class="upload"><span data-cn="↑ 导入">↑ Import</span><input type="file" id="import" accept=".json,application/json"></label>
+<button id="csv">↓ CSV</button><button class="primary" id="json">↓ JSON</button></div>
+</div></header>
+<main class="wrap">
+<div class="bar title">
+<div><h1 data-cn="日食与观测轨迹">Eclipse tracks</h1><p class="warning" data-cn="仅用于模型演示。严禁据此判断观测安全或用于导航。">Model only. Never use for eye safety or navigation.</p></div>
+<div class="actions"><select id="example" aria-label="Scenario">
+<option value="demo" data-cn="模拟 · 悉尼附近">Simulation · Near Sydney</option>
+<option value="real" data-cn="NASA · 2028 中心线">NASA · 2028 centre line</option>
+<option value="ring" data-cn="2023 · 日环食">2023 · Annular eclipse</option>
+<option value="miss" data-cn="2024 · 食带外">2024 · Outside the path</option>
+<option value="graze" data-cn="压力测试 · 擦边食">Stress · Grazing edge</option>
+<option disabled value="custom" data-cn="自定义">Custom track</option>
+</select><button id="reset" data-cn="重置">Reset</button></div>
+</div>
+<p hidden id="notice" role="alert"></p>
+<div class="layout">
+<section class="panel inputs">
+<div class="bar"><h2 data-cn="观测条件">Observer</h2><span id="status" role="status"></span></div>
+<p hidden id="issue" role="alert"></p>
+<label><span data-cn="日食日期">Eclipse date</span>
+<select id="event">
+<option value="2028" data-cn="2028 年 7 月 22 日 · 全食">22 Jul 2028 · Total</option>
+<option value="2024" data-cn="2024 年 4 月 8 日 · 全食">8 Apr 2024 · Total</option>
+<option value="2023" data-cn="2023 年 10 月 14 日 · 环食">14 Oct 2023 · Annular</option>
+</select></label>
+<div class="two">
+<label><span data-cn="海拔 (m)">Height (m)</span><input type="number" id="height" min="0" max="20000" step="1"></label>
+<label><span data-cn="时间偏移 (s)">Time shift (s)</span><input type="number" id="shift" min="-1800" max="1800" step="1"></label>
+</div>
+<p data-cn="海拔 0 至 20,000 m。偏移量为全部时刻统一加减的秒数，最多 ±1,800 s。">Use 0 to 20,000 m. The shift adds up to ±1,800 seconds to every time.</p>
+<hr>
+<div class="bar"><h2 data-cn="轨迹点">Waypoints</h2><span id="size"></span></div>
+<p id="window"></p>
+<div class="head"><span data-cn="原始 UT">Base UT</span><span data-cn="纬度 °">Lat °</span><span data-cn="经度 °">Lon °</span></div>
+<div id="rows"></div>
+<button id="add" data-cn="＋ 在最长时间段内插入">＋ Split longest leg</button>
+<p data-cn="北纬、东经为正。使用时分秒 HH:MM:SS。各段按经纬度线性插值，经度沿较短方向。">North and east are positive. Enter HH:MM:SS. Legs interpolate latitude and longitude linearly, using the shorter longitude change.</p>
+<p data-cn="切换日食会平移轨迹时间，以匹配计算时窗。">Switching events shifts the track times to match the model window.</p>
+</section>
+<section class="panel field">
+<div class="bar"><h2 data-cn="影轴投影平面">Shadow plane</h2><span id="phase" class="badge"></span></div>
+<div id="empty" hidden data-cn="更正输入后即可查看计算结果。">Correct the inputs to view the simulation.</div>
+<div id="results">
+<p hidden class="warning" id="stress" data-cn="此处的亚秒级擦边食仅为数学压力测试，不能预测实际观测时长。">The sub-second graze is a mathematical stress test. Actual eclipse timing is less certain.</p>
+<div class="stage">
+<div class="sky">
+<svg id="plot" aria-hidden="true" viewBox="0 0 480 310"></svg>
+</div>
+<div class="readout">
+<div><span data-cn="沿途中心食时长">Central phase on track</span><strong id="moving"></strong></div>
+<div><span data-cn="停在起点">Fixed at start</span><strong id="fixed"></strong></div>
+<div><span data-cn="到影轴距离">Axis distance</span><b id="distance"></b></div>
+<div><span data-cn="影半径">Shadow radius</span><b id="radius"></b></div>
+<div><span data-cn="太阳高度角估计">Sun altitude estimate</span><b id="altitude"></b></div>
+</div>
+</div>
+<div class="legend"><span class="track" data-cn="移动轨迹">Track</span><span class="fixed" data-cn="固定点">Fixed</span><span class="disk" data-cn="瞬时影区">Instant shadow</span></div>
+<div class="bar transport"><time id="clock"></time><span id="coords"></span><button id="centre" data-cn="定位食段">Jump to phase</button></div>
+<div id="timelines"></div>
+<input id="slider" type="range" step="any" aria-label="Time UT">
+<div class="bar times"><span id="start"></span><span id="end"></span></div>
+<p id="key"></p>
+<details id="details"><summary data-cn="查看时段与边界">Inspect intervals</summary><p data-cn="端点时间截断至微秒，仅供核对算法。">Times are truncated to microseconds for numerical inspection only.</p><div id="spans"></div></details>
+</div>
+</section>
+</div>
+</main>
+<footer class="wrap bar"><span lang="en">Eclipse Predictions by Fred Espenak, NASA's GSFC</span><span data-cn="本页计算，刷新前请导出 JSON。">Computed in this tab. Export JSON before refreshing.</span><a href="./LICENSE" download="LICENSE.txt" data-cn="MIT 许可">MIT License</a></footer>
+<dialog id="guide" aria-labelledby="how">
+<h2 id="how" data-cn="解读模拟结果">Reading the simulation</h2>
+<p data-cn="以影轴方向近似太阳中心方向，仅计算其高于几何地平线时，轨迹处在本影或伪本影内的总时长。偏食不计入，时窗外不外推。">The shadow axis approximates the Sun’s direction. Duration sums time inside the umbra or antumbra with the Sun's centre above the geometric horizon. Partial phases and times beyond the track are excluded.</p>
+<p data-cn="图中影轴在中心，右为投影东向，上为投影北向。轨迹线仅为采样示意，不代表地面航线。圆盘按所选时刻移动观测点处的影区半径绘制。">The axis is central, with projected east to the right and north up. Lines sample relative motion in the shadow plane. The disk uses the moving observer’s shadow radius at the selected time. This is not a ground map.</p>
+<p data-cn="固定点对照采用同一时窗和高度。未判定的短时段只计入上限。上下限描述数值计算，不包含星历误差、月缘地形、大气折射、地形或天气影响。">The fixed point uses the same time window and height. Unresolved intervals count only towards the upper limit. Numerical bounds exclude ephemeris error, lunar terrain, refraction, local terrain and weather.</p>
+<p data-cn="预设用于几何演示。轨迹不检查速度或交通可行性。可导入 2 MiB 内的 JSON，程序会重新计算。请勿分享敏感位置。">Presets illustrate geometry. Speed and travel feasibility are unchecked. Imports up to 2 MiB are recalculated. Keep private locations out of shared exports.</p>
+<form method="dialog"><button class="primary" data-cn="关闭">Close</button></form>
+</dialog>
+</body>
+</html>
